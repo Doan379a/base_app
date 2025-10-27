@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/navigation"
+    app:startDestination="@id/scrollingFragment">
+
+    <fragment
+        android:id="@+id/scrollingFragment"
+        android:name="com.example.base_ads.ScrollingFragment"
+        android:label="fragment_scrolling"
+        tools:layout="@layout/fragment_scrolling">
+        <action
+            android:id="@+id/action_scrollFragment_to_settingsFragment"
+            app:destination="@+id/settingsFragment" />
+        <action
+            android:id="@+id/action_scrollingFragment_to_articleListFragment"
+            app:destination="@id/articleListFragment" />
+
+
+    </fragment>
+    <fragment
+        android:id="@+id/settingsFragment"
+        android:name="com.example.base_ads.SettingsFragment"
+        android:label="SettingsFragment" />
+    <fragment
+        android:id="@+id/articleListFragment"
+        android:name="com.example.base_ads.ui.product.ArticleListFragment"
+        android:label="ArticleListFragment" />
+
+
+</navigation>
